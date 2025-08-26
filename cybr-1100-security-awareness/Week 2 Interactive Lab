@@ -18,3 +18,13 @@ https://gyazo.com/6d75b0f65c8400986ea08fdb973918b4
 https://gyazo.com/8dc5e3163fc1c10003d664b201116ae1
 https://gyazo.com/7063e7506d3c841cd0e42364898903be
 
+As I was messing around a little bit more with the hashes, I used a few of my old passwords to see if crackstation could hack my password. 
+Every time I would put the string hash into crack station it would tell me that the password was not found. I posted a screenshot below.
+
+https://gyazo.com/2902d8d8a04509b78764ebff328ae924
+https://gyazo.com/7f771329390fe4b3f35408e42b025a2b
+https://gyazo.com/bf21ec04a624e5df0a38ee20031363ae
+
+By using this website more, it's crazy to me to see how easily a weak password can be hacked, in just a matter of milliseconds even. I knew that there were ways to hack passwords but I didn't 
+realize that the tools that hackers use to do so work so quickly. In all honesty, it's kind of scary. It makes me think "What can I do to ensure that my password isn't hacked?" 
+Having a unique password is a good start, and also setting up the MFA for any account that you have is another good thing to do.
